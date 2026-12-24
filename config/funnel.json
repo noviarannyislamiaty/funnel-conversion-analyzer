@@ -1,0 +1,28 @@
+{
+  "name": "Tidewater Meal Kits - purchase funnel",
+  "steps": ["landing", "product_view", "add_to_cart", "checkout_start", "payment", "order_confirmed"],
+  "step_labels": {
+    "landing": "Landing",
+    "product_view": "Product view",
+    "add_to_cart": "Add to cart",
+    "checkout_start": "Checkout start",
+    "payment": "Payment",
+    "order_confirmed": "Order confirmed"
+  },
+  "session_timeout_minutes": 30,
+  "conversion_window_minutes": 60,
+  "mode": "loose",
+  "confidence_level": 0.95,
+  "alpha": 0.05,
+  "correction": "holm",
+  "segments": ["device", "traffic_source", "visitor_type", "country"],
+  "min_segment_sessions": 100,
+  "driver_model": {
+    "from_step": "checkout_start",
+    "to_step": "order_confirmed",
+    "categorical": ["device", "traffic_source", "visitor_type", "country"],
+    "numeric": ["n_product_views", "n_search", "hour_of_day"],
+    "reference_levels": {"device": "desktop", "traffic_source": "organic", "visitor_type": "new", "country": "US"}
+  },
+  "top_paths": 10
+}

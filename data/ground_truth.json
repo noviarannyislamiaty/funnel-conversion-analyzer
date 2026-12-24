@@ -1,0 +1,17 @@
+{
+  "seed": 20261223,
+  "n_users": 9800,
+  "n_visits": 14179,
+  "n_long_pauses": 244,
+  "n_events": 49324,
+  "effects": {
+    "p_view_new": 0.55,
+    "p_view_returning": 0.75,
+    "p_cart": 0.4,
+    "p_cart_paid_social": 0.22,
+    "p_checkout": 0.62,
+    "p_payment": 0.82,
+    "p_payment_mobile": 0.38,
+    "p_confirm": 0.93
+  }
+}

@@ -1,0 +1,10 @@
+14,179 sessions entered the funnel and 1,114 reached Order confirmed (7.86% overall, 95% CI 7.43%-8.31%).
+The weakest step is Product view -> Add to cart: only 38.0% continue and 5,251 sessions are lost there.
+At Checkout start -> Payment, device 'mobile' converts at 36.4% vs 79.7% for 'desktop' (43.3 pp gap, adjusted p = 1e-74).
+At Product view -> Add to cart, traffic_source 'paid_social' converts at 22.5% vs 44.3% for 'direct' (21.7 pp gap, adjusted p = 1.1e-35).
+At Landing -> Product view, visitor_type 'new' converts at 53.8% vs 72.9% for 'returning' (19.1 pp gap, adjusted p = 1.2e-99).
+No significant conversion differences after multiple-testing correction for: country.
+Converting sessions take a median of 7.0 minutes from first to last step (90th percentile 11.9 minutes).
+Of sessions that stopped after Product view, 34.2% went to 'search' next.
+Drop-off model (Checkout start -> Order confirmed, n = 2,000): 'device=mobile' has the highest odds ratio of dropping, 6.08 (95% CI 4.94-7.48); cross-validated AUC 0.71.
+3.2% of sessions loop back to an earlier funnel step at least once.

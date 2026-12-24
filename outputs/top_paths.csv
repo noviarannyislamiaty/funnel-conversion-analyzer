@@ -1,0 +1,11 @@
+path,sessions,conversions,share,conversion_rate
+landing,2605,0,0.18061429660958192,0.0
+landing > product_view,2020,0,0.1400540802884282,0.0
+landing > help_page,875,0,0.060666990223947864,0.0
+landing > search,842,0,0.05837897802121611,0.0
+landing > promo_page,816,0,0.05657630174027595,0.0
+landing > search > product_view,669,0,0.046384247382652705,0.0
+landing > product_view > promo_page,578,0,0.04007488039936213,0.0
+landing > product_view > add_to_cart > checkout_start > payment > order_confirmed,547,547,0.037925535602856546,1.0
+landing > product_view > search,521,0,0.03612285932191638,0.0
+landing > product_view > search > product_view,475,0,0.032933508978714554,0.0
